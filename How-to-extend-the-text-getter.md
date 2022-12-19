@@ -5,14 +5,14 @@ The class definition of a new text extractor should look like this:
 ```ABAP
 CLASS zcl_my_text_extractor DEFINITION FINAL CREATE PUBLIC.
   PUBLIC SECTION.
-    INTERFACES: /usi/if_exception_text.
+    INTERFACES /usi/if_exception_text.
  
     METHODS constructor
       IMPORTING
-        !i_exception TYPE REF TO cx_root.
+        i_exception TYPE REF TO cx_root.
  
   PRIVATE SECTION.
-    DATA: exception_text TYPE symsg.
+    DATA exception_text TYPE symsg.
  
 ENDCLASS.
 ```
