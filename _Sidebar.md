@@ -1,7 +1,6 @@
 <!-- Links used on this page (Declaration) -->
 [HOME]: ./Home
 
-[INST_SETU]: ./System-Setup
 [INST_CUST]: ./Maintain-Basic-Customizing
 
 [TEXT_HUSE]: ./How-to-use-the-text-getter
@@ -14,7 +13,6 @@
 
 <details><summary>[[Installation Guide|Installation-Guide]]</summary>
 
-* [System Setup][INST_SETU]
 * [Maintain Basic Customizing][INST_CUST]
 </details>
 
