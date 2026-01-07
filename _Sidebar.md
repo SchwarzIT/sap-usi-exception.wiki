@@ -11,15 +11,12 @@
 <!-- Navigation structure -->
 [HOME][HOME]
 
-<details><summary>[[Installation Guide|Installation-Guide]]</summary>
-
+[[Installation Guide|Installation-Guide]]
 * [Maintain Basic Customizing][INST_CUST]
-</details>
 
-<details><summary>[[Exception Text Getter|Exception-Text-Getter]]</summary>
-
+[[Exception Text Getter|Exception-Text-Getter]]
 * [How to use the text getter][TEXT_HUSE]
 * [How to extend the text getter][TEXT_ENHO]
-</details>
+
 
 [USI Root Exception][ROOT_EXCE]
